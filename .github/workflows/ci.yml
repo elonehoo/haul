@@ -24,7 +24,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.23.0
 
       - name: Install
         run: pnpm install --no-frozen-lockfile
@@ -46,7 +46,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.23.0
 
       - name: Install
         run: pnpm install --no-frozen-lockfile
@@ -68,7 +68,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.23.0
 
       - name: Install
         run: pnpm install --no-frozen-lockfile
@@ -90,7 +90,7 @@ jobs:
       - name: Install pnpm
         uses: pnpm/action-setup@v6.1.1
         with:
-          version: 12.21.0
+          version: 12.23.0
 
       - name: Install
         run: pnpm install --no-frozen-lockfile
